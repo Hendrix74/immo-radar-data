@@ -1,29 +1,35 @@
-## Radar immo — 2026-11-29
+## Radar immo — 2026-11-30
 
-- 14160 annonces suivies (bienici + collecteur local (lbc_alertes_2026-11-28.json) + collecteur local (lbc_alertes_2026-11-29.json) + annonces manuelles), **172 intéressantes**, dont **2 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 14278 annonces suivies (bienici + collecteur local (lbc_alertes_2026-11-29.json) + collecteur local (lbc_alertes_2026-11-30.json) + annonces manuelles), **171 intéressantes**, dont **3 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (2)
+## Nouveautés du jour (3)
 
-### 84/100 · Maison familiale parfaitement rénovée de 220 m² — Condeissiat (01400)
-[bienici](https://www.bienici.com/annonce/vente/condeissiat-01400/maison/ag754248-563472893) · maison 220 m² · DPE C · 1h02 de Lyon · 223 000 € affiché → **211 850 € négocié**
-**Tel quel + 1 lot(s) créé(s)** : loyers 2721 € HC/mois · brut **10.6 %** · cash-flow **+741 €/mois** (crédit 1554 €) · travaux 74 400 €
-Loyer de marché : 12.38 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · division : vérifier PLU, autorisation d'urbanisme et règlement de copropriété · vendu par un professionnel : honoraires probablement inclus
+### 82/100 · Maison familiale aux beaux volumes — Bretenière (21110)
+[bienici](https://www.bienici.com/annonce/vente/breteniere-21110/maison/safti-1-1748751) · maison 137 m² · DPE F · 2h13 de Lyon · 255 000 € affiché → **242 250 € négocié**
+**Colocation 5 chambres** : loyers 2620 € HC/mois · brut **9.4 %** · cash-flow **+846 €/mois** (crédit 1695 €) · travaux 68 790 €
+Loyer de marché : 13.18 €/m² (Carte des loyers (commune))
+⚠️ DPE F : location interdite à partir de 2028 · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
-### 84/100 · Appartement — Dijon (21000)
-[bienici](https://www.bienici.com/annonce/vente/dijon-21000/appartement/adapt-immo-0602012457) · appartement 132 m² · DPE N · 2h11 de Lyon · 265 000 € affiché → **251 750 € négocié**
-**Colocation 6 chambres** : loyers 2556 € HC/mois · brut **10.0 %** · cash-flow **+732 €/mois** (crédit 1546 €) · travaux 29 340 €
-Loyer de marché : 13.34 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
+### 67/100 · Maison de ville - Quartier Cathédrale !!! — Autun (71400)
+[bienici](https://www.bienici.com/annonce/vente/autun-71400/maison/ag710653-563818736) · maison 187 m² · DPE D · 2h20 de Lyon · 149 900 € affiché → **142 405 € négocié**
+**Tel quel + 2 lot(s) créé(s)** : loyers 2403 € HC/mois · brut **9.3 %** · cash-flow **+514 €/mois** (crédit 1563 €) · travaux 151 750 €
+Loyer de marché : 9.18 €/m² (Carte des loyers (commune))
+⚠️ vacance des logements forte (14.0 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · division : vérifier PLU, autorisation d'urbanisme et règlement de copropriété
+
+### 61/100 · LA BATHIE (73) - GRANGE Mitoyenne - Terrain 189 m2 — La Bâthie (73540)
+[bienici](https://www.bienici.com/annonce/vente/la-bathie-73540/maison/ag340369-563791574) · maison 120 m² · DPE N · 1h52 de Lyon · 39 000 € affiché → **37 050 € négocié**
+**Tel quel** : loyers 1158 € HC/mois · brut **24.6 %** · cash-flow **+680 €/mois** (crédit 273 €) · travaux 14 400 €
+Loyer de marché : 11.38 €/m² (Carte des loyers (commune))
+⚠️ vacance des logements forte (9.6 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · rendement > 20 % : trop beau, vérifier surface, prix et loyers avant tout · vendu par un professionnel : honoraires probablement inclus
 
 
 ## Toujours en vente (meilleures des jours précédents)
 
 - 93/100 · [PLATEAU A AMENAGER AVEC TERRAIN ET STATIONNEMENTS](https://www.bienici.com/annonce/vente/tramoyes-01390/maison/safti-1-1743901) — Tramoyes · 160 000 € · Colocation 3 chambres · +657 €/mois
-- 91/100 · [Appartement 4 pièces de 90 m² à St Martin Le Vinou](https://www.bienici.com/annonce/vente/saint-martin-le-vinoux-38950/appartement/immo-facile-61798454) — Saint-Martin-le-Vinoux · 159 000 € · Colocation 3 chambres · +565 €/mois
-- 91/100 · [Maison Bourgeoise 230 m² avec jardin 625 m²](https://www.bienici.com/annonce/vente/livron-sur-drome-26250/maison/netty-company54396zsr-house-73613) — Livron-sur-Drôme · 199 500 € · Tel quel + 2 lot(s) créé(s) · +1076 €/mois
 - 90/100 · [T4 de 80m2 avec Garage et Cave  CLERMONT-FERRAND](https://www.bienici.com/annonce/vente/clermont-ferrand-63100/appartement/apimo-87599546) — Clermont-Ferrand · 108 000 € · Colocation 3 chambres · +543 €/mois
+- 90/100 · [Appartement 4 pièces de 90 m² à St Martin Le Vinou](https://www.bienici.com/annonce/vente/saint-martin-le-vinoux-38950/appartement/immo-facile-61798454) — Saint-Martin-le-Vinoux · 159 000 € · Colocation 3 chambres · +565 €/mois
+- 90/100 · [Maison Bourgeoise 230 m² avec jardin 625 m²](https://www.bienici.com/annonce/vente/livron-sur-drome-26250/maison/netty-company54396zsr-house-73613) — Livron-sur-Drôme · 199 500 € · Tel quel + 2 lot(s) créé(s) · +1076 €/mois
 - 90/100 · [Maison Mitoyenne T5 Chambery 101 m2 - Vente en pla](https://www.bienici.com/annonce/vente/chambery-73000/maison/immo-facile-60604920) — Chambéry · 270 000 € · Immeuble tel quel + 1 lot(s) créé(s) · +1203 €/mois
 - 89/100 · [Norges la ville  Duplex 90 m2](https://www.bienici.com/annonce/vente/norges-la-ville-21490/appartement/hektor-cdimmobilier-42751) — Norges-la-Ville · 107 000 € · Colocation 3 chambres · +690 €/mois
 - 89/100 · [T4 de 80m2 avec Garage et Cave  CLERMONT-FERRAND](https://www.bienici.com/annonce/vente/clermont-ferrand-63000/appartement/apimo-87512565) — Clermont-Ferrand · 108 000 € · Colocation 3 chambres · +543 €/mois
