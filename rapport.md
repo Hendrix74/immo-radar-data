@@ -1,104 +1,74 @@
-## Radar immo — 2026-12-01
+## Radar immo — 2026-12-03
 
-- 14567 annonces suivies (bienici + collecteur local (lbc_alertes_2026-11-30.json) + collecteur local (lbc_alertes_2026-12-01.json) + annonces manuelles), **179 intéressantes**, dont **14 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 14748 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-03.json) + annonces manuelles), **180 intéressantes**, dont **9 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (14)
+## Nouveautés du jour (9)
 
-### 92/100 · Appartement Cournon D Auvergne 4 pièce(s) 89 m2 — Cournon-d'Auvergne (63800)
-[bienici](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/appartement/laforet-immo-facile-53049348) · appartement 89 m² · DPE E · 2h03 de Lyon · 129 000 € affiché → **122 550 € négocié**
-**Colocation 3 chambres** : loyers 1680 € HC/mois · brut **13.2 %** · cash-flow **+653 €/mois** (crédit 765 €) · travaux 17 430 €
-Loyer de marché : 13.62 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
-
-### 88/100 · Maison T7 , 5 chambres, jardin et garage - Avenue de la libé — Valence (26000)
-[bienici](https://www.bienici.com/annonce/vente/valence-26000/maison/hektor-demaisonpierre-35568) · maison 135 m² · DPE D · 1h22 de Lyon · 239 500 € affiché → **227 525 € négocié**
-**Colocation 5 chambres** : loyers 2335 € HC/mois · brut **10.1 %** · cash-flow **+877 €/mois** (crédit 1402 €) · travaux 27 454 €
-Loyer de marché : 11.93 €/m² (Carte des loyers (commune))
+### 84/100 ·  — Barberaz (73000)
+[bienici](https://www.bienici.com/annonce/vente/barberaz-73000/maison/apimo-87422913) · maison 130 m² · DPE E · 1h17 de Lyon · 318 000 € affiché → **302 100 € négocié**
+**Colocation 5 chambres** : loyers 2800 € HC/mois · brut **9.0 %** · cash-flow **+796 €/mois** (crédit 1901 €) · travaux 43 812 €
+Loyer de marché : 15.5 €/m² (Carte des loyers (commune))
 ⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
-### 88/100 · Maison Cournon D Auvergne 6 pièce(s) 150 m2 — Cournon-d'Auvergne (63800)
-[bienici](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/maison/laforet-immo-facile-53049350) · maison 150 m² · DPE E · 2h03 de Lyon · 265 000 € affiché → **251 750 € négocié**
-**Colocation 5 chambres** : loyers 2800 € HC/mois · brut **11.0 %** · cash-flow **+1144 €/mois** (crédit 1546 €) · travaux 29 250 €
-Loyer de marché : 13.62 €/m² (Carte des loyers (commune))
+### 83/100 · Vente Appartement 5 pièces — Clermont-Ferrand (63100)
+[bienici](https://www.bienici.com/annonce/vente/clermont-ferrand-63100/appartement/iad-france-2093166) · appartement 85 m² · DPE C · 2h02 de Lyon · 145 000 € affiché → **137 750 € négocié**
+**Colocation 4 chambres** : loyers 1540 € HC/mois · brut **10.8 %** · cash-flow **+420 €/mois** (crédit 859 €) · travaux 19 200 €
+Loyer de marché : 12.49 €/m² (Carte des loyers (commune))
 ⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
-### 81/100 · Appartement à vendre au Pont-de-Claix — Le Pont-de-Claix (38800)
-[bienici](https://www.bienici.com/annonce/vente/le-pont-de-claix-38800/appartement/hektor-306_5_dhabitat-admin-42290) · appartement 132 m² · DPE D · 1h24 de Lyon · 249 900 € affiché → **237 405 € négocié**
-**Colocation 4 chambres** : loyers 2240 € HC/mois · brut **9.4 %** · cash-flow **+431 €/mois** (crédit 1443 €) · travaux 24 840 €
-Loyer de marché : 13.02 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
+### 81/100 · Vente Immeuble 215 m² — Les Avenières (38630)
+[bienici](https://www.bienici.com/annonce/vente/les-avenieres-38630/immeuble/iad-france-2088720) · autre 215 m² · DPE N · 1h07 de Lyon · 170 000 € affiché → **161 500 € négocié**
+**Tel quel + 1 lot(s) créé(s)** : loyers 2815 € HC/mois · brut **14.4 %** · cash-flow **+1201 €/mois** (crédit 1185 €) · travaux 57 000 €
+Loyer de marché : 11.37 €/m² (Carte des loyers (commune))
+⚠️ insécurité au-dessus des villes comparables (cambriolages, source Intérieur 2025) · taxe foncière estimée (non communiquée) · division : vérifier PLU, autorisation d'urbanisme et règlement de copropriété · vendu par un professionnel : honoraires probablement inclus
 
-### 81/100 · Vente Maison/villa 6 pièces — Dijon (21000)
-[bienici](https://www.bienici.com/annonce/vente/dijon-21000/maison/iad-france-2168132) · maison 148 m² · DPE D · 2h11 de Lyon · 345 000 € affiché → **327 750 € négocié**
-**Colocation 5 chambres** : loyers 2800 € HC/mois · brut **9.1 %** · cash-flow **+789 €/mois** (crédit 1877 €) · travaux 11 250 €
-Loyer de marché : 13.34 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
-
-### 79/100 · Maison Lempdes 5 pièces 117 m2 — Lempdes (63370)
-[bienici](https://www.bienici.com/annonce/vente/lempdes-63370/maison/laforet-immo-facile-53049249) · maison 117 m² · DPE D · 1h57 de Lyon · 284 000 € affiché → **269 800 € négocié**
-**Colocation 4 chambres** : loyers 2240 € HC/mois · brut **8.4 %** · cash-flow **+541 €/mois** (crédit 1615 €) · travaux 23 040 €
-Loyer de marché : 13.65 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
-
-### 79/100 · AGENCE IMMOBILIERE LAFORET - 'SEDUM' - EXCLUSIVITE - ANNECY  — Annecy (74000)
-[bienici](https://www.bienici.com/annonce/vente/annecy-74000/appartement/laforet-immo-facile-53012451) · appartement 92 m² · DPE D · 1h41 de Lyon · 349 000 € affiché → **331 550 € négocié**
-**Colocation 5 chambres** : loyers 2735 € HC/mois · brut **8.4 %** · cash-flow **+472 €/mois** (crédit 1971 €) · travaux 25 325 €
-Loyer de marché : 20.45 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
-
-### 77/100 · Appartement T5 rénové de 86,28 m2 avec 4 chambres et deux ba — Cognin (73160)
-[bienici](https://www.bienici.com/annonce/vente/cognin-73160/appartement/hektor-hektor-easyventeimmo-13138) · appartement 86 m² · DPE D · 1h17 de Lyon · 259 000 € affiché → **246 050 € négocié**
-**Colocation 4 chambres** : loyers 2052 € HC/mois · brut **8.8 %** · cash-flow **+392 €/mois** (crédit 1410 €) · travaux 9 000 €
-Loyer de marché : 16.45 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
-
-### 77/100 · Maison Cournon D Auvergne 5 pièce(s) 115 m2 — Cournon-d'Auvergne (63800)
-[bienici](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/maison/laforet-immo-facile-53049351) · maison 115 m² · DPE D · 2h03 de Lyon · 295 000 € affiché → **280 250 € négocié**
-**Colocation 4 chambres** : loyers 2240 € HC/mois · brut **8.2 %** · cash-flow **+483 €/mois** (crédit 1672 €) · travaux 22 800 €
-Loyer de marché : 13.62 €/m² (Carte des loyers (commune))
-⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
-
-### 76/100 · Maison à vendre Ceyrat — Ceyrat (63122)
-[bienici](https://www.bienici.com/annonce/vente/ceyrat-63122/maison/netty-company54466zys-house-52346) · maison 100 m² · DPE F · 2h07 de Lyon · 110 000 € affiché → **104 500 € négocié**
-**Colocation 4 chambres** : loyers 1736 € HC/mois · brut **8.3 %** · cash-flow **+453 €/mois** (crédit 1261 €) · travaux 134 000 €
+### 74/100 · Dpt Ain (01), à vendre OYONNAX immeuble de rapport — Oyonnax (01100)
+[bienici](https://www.bienici.com/annonce/vente/oyonnax-01100/immeuble/ag340369-564347465) · autre 176 m² · DPE D · 1h11 de Lyon · 179 000 € affiché → **170 050 € négocié**
+**Immeuble tel quel + 1 lot(s) créé(s)** : loyers 2542 € HC/mois · brut **11.8 %** · cash-flow **+863 €/mois** (crédit 1306 €) · travaux 71 370 €
 Loyer de marché : 11.97 €/m² (Carte des loyers (commune))
-⚠️ DPE F : location interdite à partir de 2028 · taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · vendu par un professionnel : honoraires probablement inclus
+⚠️ vacance des logements forte (12.7 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · division : vérifier PLU, autorisation d'urbanisme et règlement de copropriété · vendu par un professionnel : honoraires probablement inclus
 
-### 75/100 · Appartement au Centre-Ville avec garage — Chalon-sur-Saône (71100)
-[bienici](https://www.bienici.com/annonce/vente/chalon-sur-saone-71100/appartement/netty-company54396zsr-appt-47301) · appartement 83 m² · DPE E · 1h33 de Lyon · 99 000 € affiché → **94 050 € négocié**
-**Colocation 3 chambres** : loyers 1362 € HC/mois · brut **12.4 %** · cash-flow **+379 €/mois** (crédit 657 €) · travaux 27 425 €
-Loyer de marché : 11.35 €/m² (Carte des loyers (commune))
-⚠️ vacance des logements forte (10.7 %) : marché locatif détendu · petit pôle étudiant (Chalon-sur-Saône, IUT) : vérifier la demande réelle en colocation avant d'acheter · vendu par un professionnel : honoraires probablement inclus
+### 70/100 ·  — Fénay (21600)
+[bienici](https://www.bienici.com/annonce/vente/fenay-21600/maison/ics-ari_REPUBLIQUE_tra-866-SRB) · maison 127 m² · DPE E · 2h04 de Lyon · 270 000 € affiché → **256 500 € négocié**
+**Colocation 4 chambres** : loyers 2236 € HC/mois · brut **8.8 %** · cash-flow **+607 €/mois** (crédit 1547 €) · travaux 24 240 €
+Loyer de marché : 12.15 €/m² (Carte des loyers (commune))
+⚠️ insécurité au-dessus des villes comparables (cambriolages, source Intérieur 2025) · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
-### 71/100 · CHALON-SUR-SAONE - CENTRE VILLE - APPARTEMENT TRIPLEX - — Chalon-sur-Saône (71100)
-[bienici](https://www.bienici.com/annonce/vente/chalon-sur-saone-71100/appartement/hektor-jayerdumas-5477) · appartement 88 m² · DPE C · 1h33 de Lyon · 139 000 € affiché → **132 050 € négocié**
-**Colocation 3 chambres** : loyers 1449 € HC/mois · brut **10.7 %** · cash-flow **+393 €/mois** (crédit 818 €) · travaux 17 323 €
-Loyer de marché : 11.35 €/m² (Carte des loyers (commune))
-⚠️ vacance des logements forte (10.7 %) : marché locatif détendu · petit pôle étudiant (Chalon-sur-Saône, IUT) : vérifier la demande réelle en colocation avant d'acheter · taxe foncière estimée (non communiquée) · charges de copropriété estimées
+### 69/100 · IDEAL POUR UN ARTISAN / MAISON avec DEPENDANCES et LOCAL-CO — Les Martres-de-Veyre (63730)
+[bienici](https://www.bienici.com/annonce/vente/les-martres-de-veyre-63730/maison/immo-facile-61569850) · maison 150 m² · DPE F · 2h10 de Lyon · 180 200 € affiché → **171 190 € négocié**
+**Colocation 4 chambres** : loyers 2156 € HC/mois · brut **9.9 %** · cash-flow **+756 €/mois** (crédit 1315 €) · travaux 72 000 €
+Loyer de marché : 9.91 €/m² (Carte des loyers (commune))
+⚠️ population en déclin (-0.6 %/an sur 2017-2023) : demande locative à vérifier · vacance des logements élevée (7.4 %) : marché locatif détendu · DPE F : location interdite à partir de 2028 · taxe foncière estimée (non communiquée)
 
-### 71/100 · SECTEUR BLETTERANS (39), À VENDRE MAISON À RAFRAÎCHIR COMPRE — Bletterans (39140)
-[bienici](https://www.bienici.com/annonce/vente/bletterans-39140/maison/ag390008-564110351) · maison 167 m² · DPE E · 1h41 de Lyon · 165 000 € affiché → **156 750 € négocié**
-**Immeuble tel quel + 3 lot(s) créé(s)** : loyers 2802 € HC/mois · brut **9.2 %** · cash-flow **+653 €/mois** (crédit 1851 €) · travaux 192 500 €
-Loyer de marché : 9.02 €/m² (Carte des loyers (commune))
-⚠️ vacance des logements forte (11.6 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · division : vérifier PLU, autorisation d'urbanisme et règlement de copropriété
+### 68/100 ·  — Marsannay-la-Côte (21160)
+[bienici](https://www.bienici.com/annonce/vente/marsannay-la-cote-21160/maison/ics-ari_REPUBLIQUE_tra-868SRB) · maison 92 m² · DPE D · 2h09 de Lyon · 223 000 € affiché → **211 850 € négocié**
+**Colocation 3 chambres** : loyers 1680 € HC/mois · brut **8.1 %** · cash-flow **+345 €/mois** (crédit 1265 €) · travaux 17 790 €
+Loyer de marché : 13.91 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
-### 68/100 · Vente Maison de village 10 pièces — Saint-Jean-de-Gonville (01630)
-[bienici](https://www.bienici.com/annonce/vente/saint-jean-de-gonville-01630/maison/iad-france-2086269) · maison 240 m² · DPE N · 1h44 de Lyon · 350 000 € affiché → **332 500 € négocié**
-**Immeuble tel quel** : loyers 4710 € HC/mois · brut **14.4 %** · cash-flow **+1862 €/mois** (crédit 1994 €) · travaux 28 800 €
-Loyer de marché : 21.1 €/m² (Carte des loyers (commune))
-⚠️ vacance des logements élevée (7.1 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
+### 62/100 · Deux logements, plusieurs possibilités ! — Châbons (38690)
+[bienici](https://www.bienici.com/annonce/vente/chabons-38690/maison/safti-1-1734866) · maison 120 m² · DPE N · 1h02 de Lyon · 150 000 € affiché → **142 500 € négocié**
+**Tel quel + 1 lot(s) créé(s)** : loyers 1624 € HC/mois · brut **9.0 %** · cash-flow **+303 €/mois** (crédit 1095 €) · travaux 60 150 €
+Loyer de marché : 11.15 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · division : vérifier PLU, autorisation d'urbanisme et règlement de copropriété · vendu par un professionnel : honoraires probablement inclus
+
+### 62/100 ·  — Gevrey-Chambertin (21220)
+[bienici](https://www.bienici.com/annonce/vente/gevrey-chambertin-21220/maison/ics-ari_REPUBLIQUE_tra-865LG) · maison 169 m² · DPE D · 2h10 de Lyon · 295 000 € affiché → **280 250 € négocié**
+**Colocation 5 chambres** : loyers 2800 € HC/mois · brut **9.9 %** · cash-flow **+973 €/mois** (crédit 1716 €) · travaux 31 530 €
+Loyer de marché : 13.36 €/m² (Carte des loyers (commune))
+⚠️ population en déclin (-0.9 %/an sur 2017-2023) : demande locative à vérifier · vacance des logements forte (9.0 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
 
 ## Toujours en vente (meilleures des jours précédents)
 
-- 93/100 · [PLATEAU A AMENAGER AVEC TERRAIN ET STATIONNEMENTS](https://www.bienici.com/annonce/vente/tramoyes-01390/maison/safti-1-1743901) — Tramoyes · 160 000 € · Colocation 3 chambres · +657 €/mois
+- 92/100 · [PLATEAU A AMENAGER AVEC TERRAIN ET STATIONNEMENTS](https://www.bienici.com/annonce/vente/tramoyes-01390/maison/safti-1-1743901) — Tramoyes · 160 000 € · Colocation 3 chambres · +657 €/mois
+- 91/100 · [Appartement Cournon D Auvergne 4 pièce(s) 89 m2](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/appartement/laforet-immo-facile-53049348) — Cournon-d'Auvergne · 129 000 € · Colocation 3 chambres · +653 €/mois
 - 90/100 · [Appartement 4 pièces de 90 m² à St Martin Le Vinou](https://www.bienici.com/annonce/vente/saint-martin-le-vinoux-38950/appartement/immo-facile-61798454) — Saint-Martin-le-Vinoux · 159 000 € · Colocation 3 chambres · +565 €/mois
 - 90/100 · [Maison Bourgeoise 230 m² avec jardin 625 m²](https://www.bienici.com/annonce/vente/livron-sur-drome-26250/maison/netty-company54396zsr-house-73613) — Livron-sur-Drôme · 199 500 € · Tel quel + 2 lot(s) créé(s) · +1076 €/mois
-- 89/100 · [Norges la ville  Duplex 90 m2](https://www.bienici.com/annonce/vente/norges-la-ville-21490/appartement/hektor-cdimmobilier-42751) — Norges-la-Ville · 107 000 € · Colocation 3 chambres · +690 €/mois
 - 89/100 · [T4 de 80m2 avec Garage et Cave  CLERMONT-FERRAND](https://www.bienici.com/annonce/vente/clermont-ferrand-63100/appartement/apimo-87599546) — Clermont-Ferrand · 108 000 € · Colocation 3 chambres · +543 €/mois
 - 89/100 · [T4 de 80m2 avec Garage et Cave  CLERMONT-FERRAND](https://www.bienici.com/annonce/vente/clermont-ferrand-63000/appartement/apimo-87512565) — Clermont-Ferrand · 108 000 € · Colocation 3 chambres · +543 €/mois
 - 89/100 · [Maison Mitoyenne T5 Chambery 101 m2 - Vente en pla](https://www.bienici.com/annonce/vente/chambery-73000/maison/immo-facile-60604920) — Chambéry · 270 000 € · Immeuble tel quel + 1 lot(s) créé(s) · +1203 €/mois
-- 88/100 · [PLATEAU A RENOVER AVEC TERRAIN ET PLACES DE PARKIN](https://www.bienici.com/annonce/vente/tramoyes-01390/maison/safti-1-1743899) — Tramoyes · 160 000 € · Colocation 4 chambres · +724 €/mois
+- 88/100 · [Norges la ville  Duplex 90 m2](https://www.bienici.com/annonce/vente/norges-la-ville-21490/appartement/hektor-cdimmobilier-42751) — Norges-la-Ville · 107 000 € · Colocation 3 chambres · +690 €/mois
 - 88/100 · [Vente Appartement 6 pièces](https://www.bienici.com/annonce/vente/grenoble-38000/appartement/iad-france-2169473) — Grenoble · 210 000 € · Colocation 4 chambres · +569 €/mois
-- 87/100 · [Immeuble à vendre Pont-Évêque](https://www.bienici.com/annonce/vente/pont-eveque-38780/immeuble/ag383197-553547288) — Pont-Évêque · 249 000 € · Immeuble tel quel + 1 lot(s) créé(s) · +1706 €/mois
+- 88/100 · [Maison Cournon D Auvergne 6 pièce(s) 150 m2](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/maison/laforet-immo-facile-53049350) — Cournon-d'Auvergne · 265 000 € · Colocation 5 chambres · +1144 €/mois
