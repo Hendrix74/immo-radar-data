@@ -1,9 +1,15 @@
 ## Radar immo — 2026-12-07
 
-- 13606 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-06.json) + collecteur local (lbc_alertes_2026-12-07.json) + annonces manuelles), **164 intéressantes**, dont **8 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13831 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-06.json) + collecteur local (lbc_alertes_2026-12-07.json) + annonces manuelles), **167 intéressantes**, dont **11 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (8)
+## Nouveautés du jour (11)
+
+### 95/100 · Vente Appartement 4 pièces — Grenoble (38000)
+[bienici](https://www.bienici.com/annonce/vente/grenoble-38000/appartement/iad-france-2165991) · appartement 106 m² · DPE D · 1h17 de Lyon · 139 000 € affiché → **132 050 € négocié**
+**Colocation 3 chambres** : loyers 1680 € HC/mois · brut **12.2 %** · cash-flow **+550 €/mois** (crédit 829 €) · travaux 19 470 €
+Loyer de marché : 13.41 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
 
 ### 92/100 · Appartement Cournon D Auvergne 4 pièce(s) 89 m2 — Cournon-d'Auvergne (63800)
 [bienici](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/appartement/laforet-immo-facile-53056247) · appartement 89 m² · DPE E · 2h03 de Lyon · 129 000 € affiché → **122 550 € négocié**
@@ -16,6 +22,12 @@ Loyer de marché : 13.62 €/m² (Carte des loyers (commune))
 **Colocation 5 chambres** : loyers 2800 € HC/mois · brut **9.0 %** · cash-flow **+825 €/mois** (crédit 1896 €) · travaux 30 450 €
 Loyer de marché : 12.49 €/m² (Carte des loyers (commune))
 ⚠️ vendu par un professionnel : honoraires probablement inclus
+
+### 79/100 · Vente Maison/villa 5 pièces — Ménétrol (63200)
+[bienici](https://www.bienici.com/annonce/vente/menetrol-63200/maison/iad-france-2174674) · maison 123 m² · DPE D · 2h05 de Lyon · 247 000 € affiché → **234 650 € négocié**
+**Colocation 4 chambres** : loyers 2076 € HC/mois · brut **8.4 %** · cash-flow **+501 €/mois** (crédit 1504 €) · travaux 39 750 €
+Loyer de marché : 11.63 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
 ### 71/100 · Bâtiments pierre - Soleymieu — Soleymieu (38460)
 [bienici](https://www.bienici.com/annonce/vente/soleymieu-38460/maison/apimo-6809783) · maison 200 m² · DPE N · 0h54 de Lyon · 56 000 € affiché → **53 200 € négocié**
@@ -46,6 +58,12 @@ Loyer de marché : 8.45 €/m² (Carte des loyers (commune))
 **Tel quel** : loyers 2826 € HC/mois · brut **8.7 %** · cash-flow **+527 €/mois** (crédit 1969 €) · travaux 35 400 €
 Loyer de marché : 11.9 €/m² (Carte des loyers (commune))
 ⚠️ vendu par un professionnel : honoraires probablement inclus
+
+### 60/100 · Vente Maison de village 3 pièces — Piégros-la-Clastre (26400)
+[bienici](https://www.bienici.com/annonce/vente/piegros-la-clastre-26400/maison/iad-france-2165777) · maison 73 m² · DPE E · 2h06 de Lyon · 45 000 € affiché → **42 750 € négocié**
+**Tel quel** : loyers 686 € HC/mois · brut **14.4 %** · cash-flow **+297 €/mois** (crédit 276 €) · travaux 8 768 €
+Loyer de marché : 10.08 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
 ### 60/100 · Exclusivité / Immeuble / 4 logements / 63160 Billom — Billom (63160)
 [bienici](https://www.bienici.com/annonce/vente/billom-63160/maison/ag060811-565395953) · maison 191 m² · DPE E · 2h03 de Lyon · 138 500 € affiché → **131 575 € négocié**
