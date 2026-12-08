@@ -1,9 +1,9 @@
 ## Radar immo — 2026-12-08
 
-- 13440 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-07.json) + collecteur local (lbc_alertes_2026-12-08.json) + annonces manuelles), **175 intéressantes**, dont **12 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13507 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-07.json) + collecteur local (lbc_alertes_2026-12-08.json) + annonces manuelles), **176 intéressantes**, dont **13 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (12)
+## Nouveautés du jour (13)
 
 ### 87/100 ·  — Grenoble (38000)
 [bienici](https://www.bienici.com/annonce/vente/grenoble-38000/appartement/century-21-202_3490_2706) · appartement 144 m² · DPE D · 1h17 de Lyon · 230 000 € affiché → **218 500 € négocié**
@@ -70,6 +70,12 @@ Loyer de marché : 9.7 €/m² (Carte des loyers (commune))
 **Tel quel** : loyers 4125 € HC/mois · brut **16.3 %** · cash-flow **+1385 €/mois** (crédit 1537 €) · travaux 27 600 €
 Loyer de marché : 21.1 €/m² (Carte des loyers (commune))
 ⚠️ vacance des logements élevée (7.1 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
+
+### 66/100 · Dijon T5 Marmuzots — Dijon (21000)
+[bienici](https://www.bienici.com/annonce/vente/dijon-21000/appartement/ag440414-565791953) · appartement 80 m² · DPE F · 2h11 de Lyon · 160 000 € affiché → **152 000 € négocié**
+**Colocation 4 chambres** : loyers 1548 € HC/mois · brut **8.4 %** · cash-flow **+277 €/mois** (crédit 1111 €) · travaux 53 000 €
+Loyer de marché : 13.34 €/m² (Carte des loyers (commune))
+⚠️ DPE F : location interdite à partir de 2028 · taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
 
 ### 63/100 ·  — Laissaud (73800)
 [bienici](https://www.bienici.com/annonce/vente/laissaud-73800/maison/century-21-202_3218_3507) · maison 222 m² · DPE F · 1h34 de Lyon · 240 000 € affiché → **228 000 € négocié**
