@@ -1,9 +1,15 @@
 ## Radar immo — 2026-12-09
 
-- 13862 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-08.json) + collecteur local (lbc_alertes_2026-12-09.json) + annonces manuelles), **181 intéressantes**, dont **7 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13910 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-08.json) + collecteur local (lbc_alertes_2026-12-09.json) + annonces manuelles), **183 intéressantes**, dont **9 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (7)
+## Nouveautés du jour (9)
+
+### 92/100 · Maison Beaumont 114m² - VOLUME et CHARME — Beaumont (63110)
+[bienici](https://www.bienici.com/annonce/vente/beaumont-63110/maison/square-habitat-immo-facile-43528721) · maison 114 m² · DPE G · 2h06 de Lyon · 129 000 € affiché → **122 550 € négocié**
+**Colocation 4 chambres** : loyers 2048 € HC/mois · brut **12.8 %** · cash-flow **+1014 €/mois** (crédit 967 €) · travaux 56 880 €
+Loyer de marché : 12.4 €/m² (Carte des loyers (commune))
+⚠️ DPE G : location interdite depuis 2025, rénovation énergétique à chiffrer · taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · vendu par un professionnel : honoraires probablement inclus
 
 ### 85/100 ·  — Fontaine (38600)
 [bienici](https://www.bienici.com/annonce/vente/fontaine-38600/appartement/century-21-202_2966_7482) · appartement 88 m² · DPE D · 1h17 de Lyon · 131 000 € affiché → **124 450 € négocié**
@@ -46,6 +52,12 @@ Loyer de marché : 10.45 €/m² (Carte des loyers (commune))
 **Colocation 4 chambres** : loyers 1924 € HC/mois · brut **8.0 %** · cash-flow **+404 €/mois** (crédit 1456 €) · travaux 37 500 €
 Loyer de marché : 11.63 €/m² (Carte des loyers (commune))
 ⚠️ vacance des logements élevée (7.8 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
+
+### 66/100 · MAISON RENOVEE 3 CHAMBRES QUARTIER RESIDENTIEL — Le Creusot (71200)
+[bienici](https://www.bienici.com/annonce/vente/le-creusot-71200/maison/netty-pietrapolis-house-73091) · maison 120 m² · DPE D · 1h55 de Lyon · 149 000 € affiché → **141 550 € négocié**
+**Colocation 3 chambres** : loyers 1581 € HC/mois · brut **10.7 %** · cash-flow **+597 €/mois** (crédit 890 €) · travaux 21 210 €
+Loyer de marché : 9.05 €/m² (Carte des loyers (commune))
+⚠️ population en déclin (-0.9 %/an sur 2017-2023) : demande locative à vérifier · vacance des logements forte (13.3 %) : marché locatif détendu · petit pôle étudiant (Le Creusot, IUT) : vérifier la demande réelle en colocation avant d'acheter · taxe foncière estimée (non communiquée)
 
 
 ## Toujours en vente (meilleures des jours précédents)
