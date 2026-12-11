@@ -1,9 +1,9 @@
 ## Radar immo — 2026-12-11
 
-- 13590 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-10.json) + collecteur local (lbc_alertes_2026-12-11.json) + annonces manuelles), **181 intéressantes**, dont **7 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13683 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-10.json) + collecteur local (lbc_alertes_2026-12-11.json) + annonces manuelles), **182 intéressantes**, dont **8 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (7)
+## Nouveautés du jour (8)
 
 ### 83/100 · Maison de bourg — Tallende (63450)
 [bienici](https://www.bienici.com/annonce/vente/tallende-63450/maison/safti-1-1752760) · maison 110 m² · DPE D · 2h08 de Lyon · 178 000 € affiché → **169 100 € négocié**
@@ -16,6 +16,12 @@ Loyer de marché : 10.38 €/m² (Carte des loyers (commune))
 **Colocation 4 chambres** : loyers 2240 € HC/mois · brut **8.3 %** · cash-flow **+504 €/mois** (crédit 1636 €) · travaux 24 120 €
 Loyer de marché : 12.49 €/m² (Carte des loyers (commune))
 ⚠️ taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
+
+### 77/100 · Maison à vendre Beaumont-lès-Valence — Beaumont-lès-Valence (26760)
+[bienici](https://www.bienici.com/annonce/vente/beaumont-les-valence-26760/maison/netty-company38403xau-house-9828) · maison 134 m² · DPE E · 1h28 de Lyon · 190 000 € affiché → **180 500 € négocié**
+**Colocation 4 chambres** : loyers 2240 € HC/mois · brut **8.0 %** · cash-flow **+449 €/mois** (crédit 1695 €) · travaux 136 015 €
+Loyer de marché : 12.34 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · vendu par un professionnel : honoraires probablement inclus
 
 ### 77/100 · Maison Cournon D Auvergne 5 pièce(s) 115 m2 — Cournon-d'Auvergne (63800)
 [bienici](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/maison/laforet-immo-facile-53066455) · maison 115 m² · DPE D · 2h03 de Lyon · 295 000 € affiché → **280 250 € négocié**
