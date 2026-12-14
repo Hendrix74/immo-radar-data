@@ -1,11 +1,16 @@
 ## Radar immo — 2026-12-14
 
-- 13598 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-13.json) + collecteur local (lbc_alertes_2026-12-14.json) + annonces manuelles), **172 intéressantes**, dont **0 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13625 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-13.json) + collecteur local (lbc_alertes_2026-12-14.json) + annonces manuelles), **173 intéressantes**, dont **1 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (0)
+## Nouveautés du jour (1)
 
-Rien de nouveau qui passe les seuils aujourd'hui.
+### 65/100 · Vente Appartement 4 pièces — Beynost (01700)
+[bienici](https://www.bienici.com/annonce/vente/beynost-01700/appartement/iad-france-2178676) · appartement 86 m² · DPE G · 0h23 de Lyon · 205 000 € affiché → **194 750 € négocié**
+**Colocation 3 chambres** : loyers 1680 € HC/mois · brut **8.2 %** · cash-flow **+152 €/mois** (crédit 1245 €) · travaux 32 655 €
+Loyer de marché : 14.13 €/m² (Carte des loyers (commune))
+⚠️ DPE G : location interdite depuis 2025, rénovation énergétique à chiffrer · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
+
 
 ## Toujours en vente (meilleures des jours précédents)
 
