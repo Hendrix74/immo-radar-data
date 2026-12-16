@@ -1,9 +1,9 @@
 ## Radar immo — 2026-12-16
 
-- 13534 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-15.json) + collecteur local (lbc_alertes_2026-12-16.json) + annonces manuelles), **182 intéressantes**, dont **8 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13576 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-15.json) + collecteur local (lbc_alertes_2026-12-16.json) + annonces manuelles), **183 intéressantes**, dont **9 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (8)
+## Nouveautés du jour (9)
 
 ### 92/100 · Maison Cournon D Auvergne 7 pièces 110 m2 — Cournon-d'Auvergne (63800)
 [bienici](https://www.bienici.com/annonce/vente/cournon-d-auvergne-63800/maison/ag440414-567568871) · maison 110 m² · DPE N · 2h03 de Lyon · 139 000 € affiché → **132 050 € négocié**
@@ -11,9 +11,9 @@
 Loyer de marché : 13.62 €/m² (Carte des loyers (commune))
 ⚠️ vendu par un professionnel : honoraires probablement inclus
 
-### 88/100 · Appartement Eybens 4 pièce(s) 81 m2 + cave + place de parkin — Eybens (38320)
+### 84/100 · Appartement Eybens 4 pièce(s) 81 m2 + cave + place de parkin — Eybens (38320)
 [bienici](https://www.bienici.com/annonce/vente/eybens-38320/appartement/immo-facile-61835006) · appartement 80 m² · DPE D · 1h26 de Lyon · 159 000 € affiché → **151 050 € négocié**
-**Colocation 4 chambres** : loyers 1696 € HC/mois · brut **10.8 %** · cash-flow **+455 €/mois** (crédit 945 €) · travaux 21 600 €
+**Colocation 3 chambres** : loyers 1680 € HC/mois · brut **10.9 %** · cash-flow **+392 €/mois** (crédit 934 €) · travaux 19 350 €
 Loyer de marché : 14.62 €/m² (Carte des loyers (commune))
 ⚠️ vendu par un professionnel : honoraires probablement inclus
 
@@ -52,6 +52,12 @@ Loyer de marché : 11.18 €/m² (Carte des loyers (commune))
 **Immeuble tel quel** : loyers 3108 € HC/mois · brut **11.5 %** · cash-flow **+985 €/mois** (crédit 1640 €) · travaux 218 500 €
 Loyer de marché : 11.18 €/m² (Carte des loyers (commune))
 ⚠️ vacance des logements élevée (7.9 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas · vendu par un professionnel : honoraires probablement inclus
+
+### 61/100 · À vendre : Eybens Appartement T5 au dernier étage de 142 m²  — Eybens (38320)
+[bienici](https://www.bienici.com/annonce/vente/eybens-38320/appartement/immo-facile-61750738) · appartement 142 m² · DPE C · 1h26 de Lyon · 290 000 € affiché → **275 500 € négocié**
+**Colocation 4 chambres** : loyers 2240 € HC/mois · brut **8.2 %** · cash-flow **+163 €/mois** (crédit 1662 €) · travaux 26 040 €
+Loyer de marché : 14.62 €/m² (Carte des loyers (commune))
+⚠️ taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
 
 
 ## Toujours en vente (meilleures des jours précédents)
