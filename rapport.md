@@ -1,9 +1,9 @@
 ## Radar immo — 2026-12-17
 
-- 13626 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-16.json) + collecteur local (lbc_alertes_2026-12-17.json) + annonces manuelles), **179 intéressantes**, dont **3 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 13674 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-16.json) + collecteur local (lbc_alertes_2026-12-17.json) + annonces manuelles), **180 intéressantes**, dont **4 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (3)
+## Nouveautés du jour (4)
 
 ### 81/100 · Appartement T4 de 83 m² à Clermont-Ferrand 63000, Boulevard  — Clermont-Ferrand (63000)
 [bienici](https://www.bienici.com/annonce/vente/clermont-ferrand-63000/appartement/ag133861-567583733) · appartement 83 m² · DPE D · 2h02 de Lyon · 144 900 € affiché → **137 655 € négocié**
@@ -16,6 +16,12 @@ Loyer de marché : 12.49 €/m² (Carte des loyers (commune))
 **Tel quel + 2 lot(s) créé(s)** : loyers 2042 € HC/mois · brut **14.2 %** · cash-flow **+943 €/mois** (crédit 867 €) · travaux 122 280 €
 Loyer de marché : 8.9 €/m² (Carte des loyers (commune))
 ⚠️ population en déclin (-0.6 %/an sur 2017-2023) : demande locative à vérifier · vacance des logements forte (10.0 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · travaux > 40 % du prix : chantier lourd, délais et aléas
+
+### 68/100 · Vente Maison traditionnelle 5 pièces — Franois (25770)
+[bienici](https://www.bienici.com/annonce/vente/franois-25770/maison/iad-france-2180596) · maison 113 m² · DPE D · 2h30 de Lyon · 252 000 € affiché → **239 400 € négocié**
+**Colocation 4 chambres** : loyers 2044 € HC/mois · brut **8.6 %** · cash-flow **+548 €/mois** (crédit 1443 €) · travaux 22 560 €
+Loyer de marché : 12.47 €/m² (Carte des loyers (commune))
+⚠️ population en déclin (-0.6 %/an sur 2017-2023) : demande locative à vérifier · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
 ### 60/100 · Maison de village avec garage et jardin — Froges (38190)
 [bienici](https://www.bienici.com/annonce/vente/froges-38190/maison/netty-company36937mdr-house-1300) · maison 87 m² · DPE G · 1h40 de Lyon · 139 000 € affiché → **132 050 € négocié**
