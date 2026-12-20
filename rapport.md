@@ -1,6 +1,6 @@
 ## Radar immo — 2026-12-20
 
-- 12653 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-19.json) + collecteur local (lbc_alertes_2026-12-20.json) + annonces manuelles), **171 intéressantes**, dont **0 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 12655 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-19.json) + collecteur local (lbc_alertes_2026-12-20.json) + annonces manuelles), **171 intéressantes**, dont **0 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
 ## Nouveautés du jour (0)
