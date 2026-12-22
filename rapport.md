@@ -1,9 +1,9 @@
 ## Radar immo — 2026-12-22
 
-- 12243 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-21.json) + collecteur local (lbc_alertes_2026-12-22.json) + annonces manuelles), **173 intéressantes**, dont **6 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 12282 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-21.json) + collecteur local (lbc_alertes_2026-12-22.json) + annonces manuelles), **174 intéressantes**, dont **7 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (6)
+## Nouveautés du jour (7)
 
 ### 89/100 · Vente Appartement 4 pièces — Grenoble (38100)
 [bienici](https://www.bienici.com/annonce/vente/grenoble-38100/appartement/iad-france-2183476) · appartement 98 m² · DPE C · 1h17 de Lyon · 159 000 € affiché → **151 050 € négocié**
@@ -40,6 +40,12 @@ Loyer de marché : 12.44 €/m² (Carte des loyers (commune))
 **Colocation 4 chambres** : loyers 2240 € HC/mois · brut **9.0 %** · cash-flow **+375 €/mois** (crédit 1516 €) · travaux 23 359 €
 Loyer de marché : 14.98 €/m² (Carte des loyers (commune))
 ⚠️ insécurité au-dessus des villes comparables (cambriolages, source Intérieur 2025) · taxe foncière estimée (non communiquée) · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
+
+### 63/100 · Vente Appartement 4 pièces — Chalon-sur-Saône (71100)
+[bienici](https://www.bienici.com/annonce/vente/chalon-sur-saone-71100/appartement/iad-france-2181063) · appartement 85 m² · DPE C · 1h33 de Lyon · 149 000 € affiché → **141 550 € négocié**
+**Colocation 3 chambres** : loyers 1398 € HC/mois · brut **9.7 %** · cash-flow **+305 €/mois** (crédit 869 €) · travaux 16 950 €
+Loyer de marché : 11.35 €/m² (Carte des loyers (commune))
+⚠️ vacance des logements forte (10.7 %) : marché locatif détendu · petit pôle étudiant (Chalon-sur-Saône, IUT) : vérifier la demande réelle en colocation avant d'acheter · taxe foncière estimée (non communiquée) · charges de copropriété estimées
 
 
 ## Toujours en vente (meilleures des jours précédents)
