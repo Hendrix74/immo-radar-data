@@ -1,9 +1,9 @@
 ## Radar immo — 2026-12-23
 
-- 12406 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-22.json) + collecteur local (lbc_alertes_2026-12-23.json) + annonces manuelles), **175 intéressantes**, dont **4 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 12433 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-22.json) + collecteur local (lbc_alertes_2026-12-23.json) + annonces manuelles), **176 intéressantes**, dont **5 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (4)
+## Nouveautés du jour (5)
 
 ### 84/100 · Longère en pierre rénovée - 192m² - Grand terrain — Saint-Germain-du-Plain (71370)
 [bienici](https://www.bienici.com/annonce/vente/saint-germain-du-plain-71370/maison/apimo-86833192) · maison 192 m² · DPE A · 1h40 de Lyon · 219 000 € affiché → **208 050 € négocié**
@@ -28,6 +28,12 @@ Loyer de marché : 13.29 €/m² (Carte des loyers (commune))
 **Colocation 3 chambres** : loyers 1596 € HC/mois · brut **8.9 %** · cash-flow **+275 €/mois** (crédit 1081 €) · travaux 6 750 €
 Loyer de marché : 11.96 €/m² (Carte des loyers (commune))
 ⚠️ vacance des logements élevée (8.8 %) : marché locatif détendu · petit pôle étudiant (Bourg-en-Bresse, IUT) : vérifier la demande réelle en colocation avant d'acheter · taxe foncière estimée (non communiquée) · charges de copropriété estimées
+
+### 63/100 · ROANNE – IMMEUBLE DE RAPPORT DE 4 APPARTEMENTS À FORT POTENT — Roanne (42300)
+[bienici](https://www.bienici.com/annonce/vente/roanne-42300/immeuble/ag311656-569066432) · autre 170 m² · DPE N · 1h17 de Lyon · 154 000 € affiché → **146 300 € négocié**
+**Immeuble tel quel** : loyers 1960 € HC/mois · brut **13.0 %** · cash-flow **+706 €/mois** (crédit 913 €) · travaux 20 400 €
+Loyer de marché : 9.54 €/m² (Carte des loyers (commune))
+⚠️ vacance des logements forte (11.4 %) : marché locatif détendu · taxe foncière estimée (non communiquée) · vendu par un professionnel : honoraires probablement inclus
 
 
 ## Toujours en vente (meilleures des jours précédents)
