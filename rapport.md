@@ -1,15 +1,21 @@
 ## Radar immo — 2026-12-24
 
-- 12013 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-23.json) + collecteur local (lbc_alertes_2026-12-24.json) + annonces manuelles), **173 intéressantes**, dont **2 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 12029 annonces suivies (bienici + collecteur local (lbc_alertes_2026-12-23.json) + collecteur local (lbc_alertes_2026-12-24.json) + annonces manuelles), **174 intéressantes**, dont **3 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (2)
+## Nouveautés du jour (3)
 
 ### 91/100 · Appartement T6 de 112M² avec balcon plein sud — Bourg-en-Bresse (01000)
 [bienici](https://www.bienici.com/annonce/vente/bourg-en-bresse-01000/appartement/safti-1-1756862) · appartement 112 m² · DPE D · 1h01 de Lyon · 156 000 € affiché → **148 200 € négocié**
 **Colocation 4 chambres** : loyers 1944 € HC/mois · brut **12.6 %** · cash-flow **+742 €/mois** (crédit 934 €) · travaux 22 440 €
 Loyer de marché : 11.96 €/m² (Carte des loyers (commune))
 ⚠️ vacance des logements élevée (8.8 %) : marché locatif détendu · petit pôle étudiant (Bourg-en-Bresse, IUT) : vérifier la demande réelle en colocation avant d'acheter · taxe foncière estimée (non communiquée) · charges de copropriété estimées
+
+### 61/100 · Vente Appartement 4 pièces — Bourg-en-Bresse (01000)
+[bienici](https://www.bienici.com/annonce/vente/bourg-en-bresse-01000/appartement/iad-france-2182906) · appartement 92 m² · DPE E · 1h01 de Lyon · 199 000 € affiché → **189 050 € négocié**
+**Colocation 3 chambres** : loyers 1596 € HC/mois · brut **8.9 %** · cash-flow **+165 €/mois** (crédit 1081 €) · travaux 6 750 €
+Loyer de marché : 11.96 €/m² (Carte des loyers (commune))
+⚠️ vacance des logements élevée (8.8 %) : marché locatif détendu · petit pôle étudiant (Bourg-en-Bresse, IUT) : vérifier la demande réelle en colocation avant d'acheter · vendu par un professionnel : honoraires probablement inclus
 
 ### 60/100 · Plateau de 100 m² à aménager — Le Puy-en-Velay (43000)
 [bienici](https://www.bienici.com/annonce/vente/le-puy-en-velay-43000/appartement/immo-facile-61849941) · appartement 102 m² · DPE N · 2h02 de Lyon · 60 000 € affiché → **57 000 € négocié**
