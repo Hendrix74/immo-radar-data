@@ -1,11 +1,16 @@
 ## Radar immo — 2027-01-02
 
-- 10359 annonces suivies (bienici + collecteur local (lbc_alertes_2027-01-01.json) + collecteur local (lbc_alertes_2027-01-02.json) + annonces manuelles), **155 intéressantes**, dont **0 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
+- 10368 annonces suivies (bienici + collecteur local (lbc_alertes_2027-01-01.json) + collecteur local (lbc_alertes_2027-01-02.json) + annonces manuelles), **156 intéressantes**, dont **1 nouvelles** aujourd'hui. Seuils : cash-flow ≥ 0 €, brut ≥ 8.0 %, score ≥ 60.
 - Erreurs de collecte : 1 (voir journal).
 
-## Nouveautés du jour (0)
+## Nouveautés du jour (1)
 
-Rien de nouveau qui passe les seuils aujourd'hui.
+### 80/100 · Roanne hypercentre - T4 rénové de 102 m² - Colocation en pla — Roanne (42300)
+[bienici](https://www.bienici.com/annonce/vente/roanne-42300/appartement/dr-house-immo-1-1149227) · appartement 102 m² · DPE C · 1h17 de Lyon · 130 000 € affiché → **123 500 € négocié**
+**Colocation 3 chambres** : loyers 1410 € HC/mois · brut **11.8 %** · cash-flow **+465 €/mois** (crédit 716 €) · travaux 6 750 €
+Loyer de marché : 9.54 €/m² (Carte des loyers (commune))
+⚠️ vacance des logements forte (11.4 %) : marché locatif détendu · petit pôle étudiant (Roanne, IUT) : vérifier la demande réelle en colocation avant d'acheter · charges de copropriété estimées · vendu par un professionnel : honoraires probablement inclus
+
 
 ## Toujours en vente (meilleures des jours précédents)
 
